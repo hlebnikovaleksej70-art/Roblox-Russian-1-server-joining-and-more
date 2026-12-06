@@ -1,39 +1,39 @@
 # Roblox-Russian-1-server-joining-and-more
-Joining minimal players server, video game, servers+
 
-Userscript for Violentmonkey/Tampermonkey. Works on Roblox game pages.
+Поиск серверов с минимальным количеством игроков, встроенные видеогайды и расширенный список серверов.
 
-## Features
+Юзерскрипт для Violentmonkey / Tampermonkey с русскоязычным интерфейсом. Работает на страницах игр в Roblox.
 
-• The "Join 1-player server" button looks for a server with 1 player, and if none is available, picks the server with the lowest player count.
-• The "+" button expands a list of servers with the lowest player count (players, ping, FPS) and a "Join" button.
-• Video tutorial block: the script searches YouTube for Game In Roblox "title", GPT-4o selects a suitable video based on the game description, and embeds the player below the buttons.
-• Error handling: API rate limits (429), empty server lists, and network failures.
+## Возможности
 
-## Installation
+* **Кнопка «Зайти на сервер с 1 игроком»** (или аналогичная кнопка быстрого входа) — ищет сервер с 1 игроком, а если таких нет, автоматически подключает к серверу с наименьшим количеством игроков.
+* **Кнопка «+»** — раскрывает список серверов с минимальным онлайном (отображается число игроков, пинг, FPS) и кнопкой «Войти» напротив каждого.
+* **Блок видеогайдов** — скрипт ищет на YouTube видео по запросу `Game In Roblox "название игры"`, нейросеть GPT-4o выбирает наиболее подходящий ролик на основе описания игры и встраивает плеер прямо под кнопками.
+* **Обработка ошибок** — корректная реакция на лимиты запросов API (ошибка 429), пустые списки серверов и сбои сети.
 
-1. Install Violentmonkey.
-2. Click Install script.
-3. Open any game page on roblox.com.
+## Установка
 
-GPT-4o Setup (optional)
+1. Установите расширение [Violentmonkey](https://chromewebstore.google.com/detail/violetmonkey/jinjaccalgkegednnccohejagnlnfdag) или [Tampermonkey](https://tampermonkey.net).
+2. Откройте файл скрипта в репозитории и нажмите **Raw** (или кнопку установки скрипта).
+3. Перейдите на страницу любой игры на сайте `roblox.com`.
 
-Click ⚙ in the tutorial block and paste your OpenAI API key.
-• The key is stored only locally in Violentmonkey and is sent exclusively to api.openai.com.
-• Requests are billed to your OpenAI account.
-• Without a key, videos are selected using keywords (guide, tutorial, etc.).
+### Настройка GPT-4o (необязательно)
 
-## Limitations
+Нажмите на иконку **⚙** в блоке с видеогайдом и вставьте свой API-ключ OpenAI:
+* Ключ хранится **только локально** в хранилище Violentmonkey/Tampermonkey и отправляется исключительно на `https://openai.com`.
+* Запросы тарифицируются согласно вашему аккаунту OpenAI.
+* **Без API-ключа** скрипт всё равно работает: видео подбираются автоматически по ключевым словам (`guide`, `tutorial` и др.).
 
-• GPT evaluates only metadata (titles, channels, duration) and the game description, not the video content itself.
-• YouTube search relies on parsing the search results page. If YouTube changes its layout, search may stop working.
-• Some videos disable embedding. In that case, use the "Open on YouTube" link.
+## Ограничения
 
-## Disclaimer
+* GPT оценивает только метаданные ролика (название, канал, длительность) и описание игры, а не само содержимое видео.
+* Поиск по YouTube работает за счёт парсинга страницы результатов. Если YouTube изменит вёрстку, поиск может временно перестать работать.
+* Авторы некоторых роликов запрещают их встраивание на сторонние сайты. В таком случае воспользуйтесь ссылкой «Открыть на YouTube».
 
-This project is unofficial and is not affiliated with Roblox Corporation, YouTube, or OpenAI.
-The script uses the public servers API and the website's standard game launch mechanism. It does not bypass security or automate gameplay.
+## Дисклеймер
 
-## License
+Проект является неофициальным и никак не связан с Roblox Corporation, YouTube или OpenAI. Скрипт использует публичный API серверов и стандартный механизм запуска игр на сайте Roblox. Он не обходит системы защиты и не автоматизирует игровой процесс.
+
+## Лицензия
 
 MIT
