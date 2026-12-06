@@ -34,6 +34,6 @@ Click ⚙ in the tutorial block and paste your OpenAI API key.
 This project is unofficial and is not affiliated with Roblox Corporation, YouTube, or OpenAI.
 The script uses the public servers API and the website's standard game launch mechanism. It does not bypass security or automate gameplay.
 
-License
+## License
 
-## MIT
+MIT
