@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         Roblox: Зайти на 1-чел сервер + туториал с YouTube
-// @namespace    https://github.com/YOUR_USER/YOUR_REPO
+// @namespace    https://github.com/hlebnikovaleksej70-art/Roblox-Russian-1-server-joining-and-more
 // @version      1.2.0
 // @description  Кнопка входа на малонаселённый сервер, список серверов и видео-туториал с YouTube, выбранный GPT-4o
 // @author       YOUR_USER
