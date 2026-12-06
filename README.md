@@ -1,8 +1,6 @@
 # Roblox-Russian-1-server-joining-and-more
 Joining minimal players server, video game, servers+
 
-# Roblox: Small Server + Tutorial
-
 Userscript for Violentmonkey/Tampermonkey. Works on Roblox game pages.
 
 ## Features
